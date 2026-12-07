@@ -23,7 +23,7 @@ jobs:
 
       - name: Extract Android Project
         run: |
-          unzip -o MerajAI-stage2.zip
+          unzip -o MerajAI-stage2-fixed.zip
           cd MerajAI-stage2
           chmod +x gradlew
 
